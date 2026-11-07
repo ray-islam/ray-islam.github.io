@@ -436,6 +436,10 @@ p {
     line-height: 1.7;
 }
 
+.about-text {
+    text-align: justify;
+}
+
 .about-preview-action {
     display: flex;
     justify-content: flex-end;
