@@ -37,3 +37,10 @@
         grid-auto-flow: row;
     }
 }
+#education .study-note {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: none;
+    text-align: center;
+    margin-top: 24px;
+}
